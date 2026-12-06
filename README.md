@@ -22,11 +22,11 @@ built, set the controls and verify the result; the agents write the code.
 - A self-hosted GPU server defined entirely as code, including local document AI that reads and files
   scanned records without a cloud service (private).
 
-**How I work.** 1,546 merged pull requests since July 2026, each through a required CI job, security scans
+**How I work.** Over 1,800 merged pull requests since July 2026 (1,548 excluding Renovate), each through a required CI job, security scans
 and an AI code review that must post before merge. The method, the controls and what went wrong:
 [agentic-engineering](https://github.com/andtoni/agentic-engineering).
 
 Repositories marked *public mirror* are sanitised copies of private repositories: secrets, personal data and
 infrastructure details are removed, and every update passes a leak check before it is published.
 
-[ORCID 0000-0002-1601-4103](https://orcid.org/0000-0002-1601-4103)
+[ORCID 0000-0002-1601-4103](https://orcid.org/0000-0002-1601-4103) · [LinkedIn](https://www.linkedin.com/in/andrea-tonelli-94896518a)
